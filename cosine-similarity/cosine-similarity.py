@@ -8,8 +8,8 @@ def cosine_similarity(a: list, b: list) -> float:
     a = np.array(a)
     b = np.array(b)
 
-    norm_a = np.linalg.norm(a)
-    norm_b = np.linalg.norm(b)
+    norm_a = math.sqrt(sum(x*x for x in a))
+    norm_b = math.sqrt(sum(y*y for y in b))
 
     if (norm_a == 0 or norm_b == 0):
         return 0.0
